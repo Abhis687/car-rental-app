@@ -1,0 +1,18 @@
+packages:
+  "framer-motion": "For page transitions and fluid component animations"
+  "recharts": "For beautiful admin dashboard statistics visualization"
+  "date-fns": "For formatting booking dates nicely"
+  "clsx": "For conditional class merging"
+  "tailwind-merge": "For conditional class merging"
+
+images:
+  - path: "artifacts/car-rental/public/images/hero-bg.png"
+    description: "Dark, sleek abstract background with glowing electric blue neon lines and subtle luxury automotive geometric patterns"
+    aspect_ratio: "16:9"
+  - path: "artifacts/car-rental/public/images/logo.png"
+    description: "Minimalist geometric car silhouette logo in glowing electric blue on a solid black transparent background"
+    aspect_ratio: "1:1"
+
+notes:
+  - Global fetch interceptor added in App.tsx to attach JWT from localStorage.
+  - Using generated hooks from @workspace/api-client-react.
